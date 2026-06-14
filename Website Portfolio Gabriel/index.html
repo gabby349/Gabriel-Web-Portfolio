@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gabriel Castillo — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">IT Student · Panpacific University · Philippines</div>
+        <h1 class="hero-name">Gabriel<br><span>Castillo.</span></h1>
+        <p class="hero-desc">
+          Full-stack developer and BSIT student who builds purposeful web systems —
+          from role-based dashboards to QR-powered campus tools.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#projects">View Projects</a>
+          <a class="btn-outline" href="#contact">Get in Touch</a>
+          <a class="btn-outline" href="files/Resume.pdf" target="_blank">View Resume</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img src="image/profile.jpg" alt="Gabriel Castillo" class="hero-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">About</div>
+    <h2 class="section-title">Developer &amp;<br>Problem Solver</h2>
+    <div class="about-grid about-grid-single">
+      <div class="about-body reveal">
+        <p>
+          I'm a Bachelor of Science in Information Technology student at Panpacific University
+          Tayug Campus, specializing in building practical web systems that solve real institutional
+          challenges. My capstone work centers on a Gate Pass System for campus exit monitoring —
+          a PHP, MySQL, and vanilla JS application with five distinct role-based dashboards and QR
+          code functionality.
+        </p>
+        <p>
+          Beyond code, I handle technical documentation, system architecture, and database design
+          for my project team. I care about writing clean, maintainable code and delivering systems
+          that are genuinely useful to the people who use them.
+        </p>
+        <p>
+          I'm also actively preparing for the SC-900 Microsoft Security, Compliance, and Identity
+          Fundamentals certification, broadening my knowledge of cloud security and identity platforms.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title">Technologies I<br>Work With</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-name">HTML / CSS</div>
+        <div class="skill-level">Frontend · Proficient</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-level">Frontend · Proficient</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-name">PHP</div>
+        <div class="skill-level">Backend · Proficient</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-name">MySQL</div>
+        <div class="skill-level">Database · Proficient</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-name">XAMPP</div>
+        <div class="skill-level">Environment · Proficient</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-name">Java</div>
+        <div class="skill-level">Programming · Intermediate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">Projects</div>
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-list">
+
+      <a class="project-row reveal" href="https://gatepass.lt" target="_blank">
+        <div class="project-num">01</div>
+        <div>
+          <div class="project-name">Gate Pass System</div>
+          <div class="project-desc">
+            Web-based campus exit monitoring system with QR scanning, JWT auth, and five role-based
+            dashboards — deployed on Hostinger.
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">JS</span>
+          <span class="tag">QR Code</span>
+        </div>
+      </a>
+
+      <div class="project-row reveal">
+        <div class="project-num">02</div>
+        <div>
+          <div class="project-name">E-Waste Donation System</div>
+          <div class="project-desc">
+            A web-based platform for managing and facilitating the donation of electronic waste,
+            promoting sustainable disposal and community environmental awareness.
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">JS</span>
+          <span class="tag">Web</span>
+        </div>
+      </div>
+
+      <div class="project-row reveal">
+        <div class="project-num">03</div>
+        <div>
+          <div class="project-name">Coin Sorting &amp; Counting Machine</div>
+          <div class="project-desc">
+            IoT-based machine that automatically sorts and counts coins by denomination,
+            integrated with a microcontroller and real-time digital display.
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="tag">IoT</span>
+          <span class="tag">Arduino</span>
+          <span class="tag">Hardware</span>
+          <span class="tag">Embedded</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">Let's Connect</h2>
+    <p class="contact-sub">
+      I'm open to collaboration, freelance projects, and opportunities in web development.
+      Reach out through any of the channels below.
+    </p>
+    <div class="contact-links">
+      <a class="contact-link" href="https://www.linkedin.com/in/gabriel-castillo-199aa8398/" target="_blank">LinkedIn</a>
+      <a class="contact-link" href="files/Resume.pdf" target="_blank">Resume</a>
+      <a class="contact-link" href="mailto:gabrielcastillo068@gmail.com">Email Me</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Gabriel J. Castillo</span>
+    <span>BSIT · Panpacific University Tayug</span>
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
